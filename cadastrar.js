@@ -1,4 +1,4 @@
-const urlBackend = musicas-backend-kappa.vercel.app
+const urlBackend = "https://musicas-backend-kappa.vercel.app"
 
 const inputTitulo = document.getElementById("titulo")
 const inputArtista = document.getElementById("artista")
